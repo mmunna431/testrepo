@@ -1,0 +1,24 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: deploy-3
+  labels:
+    city: main-city
+spec:
+  replicas: 2
+  revisionHistoryLimit: 10
+  selector: 
+    matchLabels:
+      city: hyd-3
+  template:
+    metadata:
+      name: hyd-temp
+      labels:
+        city: hyd-3
+    spec:
+      containers:
+        - name: hyd-cont
+          image: shaikmustafa/dm
+          ports:
+            - containerPort: 80
