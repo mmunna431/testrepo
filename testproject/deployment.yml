@@ -2,7 +2,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: deploy-3
+  name: deploy-1
   labels:
     city: main-city
 spec:
