@@ -6,7 +6,7 @@ metadata:
   labels:
     city: main-city
 spec:
-  replicas: 5
+  replicas: 3
   revisionHistoryLimit: 10
   selector: 
     matchLabels:
