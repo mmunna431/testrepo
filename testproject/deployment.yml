@@ -19,6 +19,6 @@ spec:
     spec:
       containers:
         - name: hyd-cont
-          image: shaikmustafa/dm
+          image: shaikmustafa/cycle
           ports:
             - containerPort: 80
